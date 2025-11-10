@@ -1,0 +1,364 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.all{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.boxanimation{
+    width: 200px;
+    height: 100px;
+    background-color: aquamarine;
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: animation2 5s;
+}
+
+@keyframes animation2{
+    0%{transform: scale(0.5);
+        background-color: rgb(26, 67, 28);
+
+    }
+
+    25%{transform: scale(0.7);
+        background-color: aquamarine;
+
+    }
+    50%{transform: scale(0.8);
+        background-color: blueviolet;
+
+    }
+    75%{transform: scale(0.9    );
+        background-color: brown;
+
+    }
+
+    100%{
+        transform: scale(2);
+        background-color: lemonchiffon;
+    }
+
+    
+}
+.boxanimation2{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(95, 132, 35);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate 5s ease-in;
+
+}
+
+@keyframes rotate{
+    0%{
+        transform: rotate(0deg);
+        background-color: brown;
+
+    }
+    25%{
+        transform: scale(90deg);
+        background-color: rgb(54, 8, 41);
+    }
+    100%{
+      transform: rotate(360deg);
+      background-color: dimgrey;
+    }
+}
+.boxanimation3{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(57, 7, 91);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate2 5s ease-in;
+}
+
+@keyframes rotate2{
+    0%{
+        transform: rotate(-100px,0px);
+        background-color: rgb(109, 109, 235);
+    }
+    100%{
+      transform: translate();
+      background-color: #ddd3;
+    }
+}
+.boxanimation4{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(225, 207, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate5 5s ease-in;
+}
+
+@keyframes rotate5{
+    0%{
+        transform: scale(0px,100px);
+        background-color: blue;
+    }
+    100%{
+      transform: translate();
+    }
+} */
+
+.diboxanimation1{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(225, 207, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate1 5s ease-in;
+}
+@keyframes rotate1{
+    0%{
+        transform: scale(0px,100px);
+        background-color: blue;
+    }
+    100%{
+      transform: rotate();
+    }
+} 
+
+.diboxanimation2{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(225, 51, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate2 5s ease-in;
+}
+@keyframes rotate2{
+    0%{
+        transform: scale(100px,0px);
+        background-color: blue;
+    }
+    100%{
+      transform: scale();
+      background-color: aqua;
+    }
+} 
+.diboxanimation3{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(225, 136, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate3 5s ease-in;
+}
+@keyframes rotate3{
+    0%{
+        transform: translate(0px,-100px);
+        background-color: blue;
+    }
+    100%{
+      transform: translate();
+      background-color: burlywood;
+    }
+} 
+
+.diboxanimation4{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(225, 207, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate4 5s ease-in;
+}
+@keyframes rotate4{
+    0%{
+        transform: translate(-100px,0px);
+        background-color: blue;
+    }
+    100%{
+      transform: translate();
+      background-color: cadetblue;
+    }
+} 
+
+/* .all{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+} */
+
+.diboxanimation1{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(67, 66, 57);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate1 5s ease-in;
+}
+@keyframes rotate1{
+    0%{
+        transform: translate(0px,100px);
+        background-color: blue;
+    }
+    100%{
+      transform: translate();
+      background-color: chartreuse;
+    }
+} 
+
+.diboxanimation5{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(12, 154, 225);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate5 5s ease-in;
+}
+@keyframes rotate5{
+    0%{
+        transform: translate(100px,0px);
+        background-color: blue;
+    }
+    100%{
+      transform: translate();
+      background-color: darkgrey;
+    }
+} 
+.diboxanimation{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(37, 225, 12);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: rotate3 5s ease-in;
+}
+@keyframes rotate3{
+    0%{
+        transform: translate(0px,-100px);
+        background-color: rgb(182, 11, 11);
+    }
+    100%{
+      transform: translate();
+      background-color: chocolate;
+    }
+}  
+
+.skew{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(21, 210, 115);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: skew 4s;
+}
+@keyframes skew{
+    0%{
+        transform: skew(30deg);
+        background-color: rgba(4, 4, 4, 0.867);
+    }
+    25%{
+        transform: translate(0.5);
+    
+    }
+}
+.transition{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(21, 210, 115);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: transition 4s;
+}
+@keyframes transition{
+    0%{
+        transform: rotate(30deg);
+        background-color: rgb(18, 18, 199);
+    }
+    25%{
+        transform: skew(3px);
+        background-color: #000;
+    }
+}
+
+
+.transition1{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(21, 210, 115);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: c 4s;
+}
+@keyframes c{
+    0%{
+        transform: scale(0.5);
+        background-color: rgb(199, 166, 18);
+    }
+    25%{
+        transform: skew(20deg);
+        background-color: #000;
+    }
+}
+
+.transition2{
+     width: 200px;
+    height: 100px;
+    background-color: rgb(21, 210, 115);
+    margin-left: 150px;
+    margin-top: 50px;
+    text-align: center; 
+    padding-top: 50px;
+    border-radius: 15px;
+    animation: w 4s;
+}
+@keyframes w{
+    0%{
+        transform: rotate(30deg);
+        background-color: rgb(16, 16, 33);
+    }
+    25%{
+        transform: translate(3px);
+        background-color: #000;
+    }
+}
+
+
